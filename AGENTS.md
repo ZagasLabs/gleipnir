@@ -39,3 +39,9 @@ reusable skills and minimal deterministic validators.
 
 Do not introduce a custom agent runtime or CLI
 without an approved technical need.
+
+## Start here
+
+- Use [the index](docs/INDEX.md) to locate canonical sources.
+- Use [project state](docs/project/STATE.md) to find the active work,
+  evidence and next authorized action.
